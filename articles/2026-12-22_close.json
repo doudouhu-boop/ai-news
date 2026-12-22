@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22 17:25:35 HKT",
+  "generated_at": "2026-12-22 19:21:13 HKT",
   "session": "收盘",
   "data_source": "eastmoney",
   "article": [
@@ -9,15 +9,15 @@
       "data": {
         "outputs": {},
         "status": "failed",
-        "error": "出现了一点问题，请稍后再试；如果问题持续，请联系支持，并提供错误码 400000-122109172993794893。",
+        "error": "出现了一点问题，请稍后再试；如果问题持续，请联系支持，并提供错误码 400000-122120811801518161。",
         "error_code": 400000,
-        "workflow_run_id": "122109172993794893",
-        "elapsed_time": 0.002952517,
+        "workflow_run_id": "122120811801518161",
+        "elapsed_time": 0.002751958,
         "inputs": {
           "id": "iyuu6dl5sbcp",
           "query": "你是港美股券商编辑，写纯事实快讯。当前时段：收盘。\n\n## 行情数据（按成交额降序）\n[\n  {\n    \"code\": \"03033\",\n    \"name\": \"南方恒生科技\",\n    \"price\": 3.488,\n    \"change_pct\": -1.75,\n    \"turnover\": 13536269824.0,\n    \"turnover_display\": \"135.4亿\"\n  },\n  {\n    \"code\": \"02800\",\n    \"name\": \"盈富基金\",\n    \"price\": 22.44,\n    \"change_pct\": 0.27,\n    \"turnover\": 9071567616.0,\n    \"turnover_display\": \"90.7亿\"\n  },\n  {\n    \"code\": \"02513\",\n    \"name\": \"智谱\",\n    \"price\": 486.4,\n    \"change_pct\": -13.91,\n    \"turnover\": 7404415232.0,\n    \"turnover_display\": \"74.0亿\"\n  },\n  {\n    \"code\": \"00100\",\n    \"name\": \"MINIMAX-W\",\n    \"price\": 226.6,\n    \"change_pct\": -8.48,\n    \"turnover\": 7346065408.0,\n    \"turnover_display\": \"73.5亿\"\n  },\n  {\n    \"code\": \"00700\",\n    \"name\": \"腾讯控股\",\n    \"price\": 344.6,\n    \"change_pct\": -1.37,\n    \"turnover\": 5308987392.0,\n    \"turnover_display\": \"53.1亿\"\n  },\n  {\n    \"code\": \"00981\",\n    \"name\": \"中芯国际\",\n    \"price\": 45.94,\n    \"change_pct\": -6.59,\n    \"turnover\": 4844952832.0,\n    \"turnover_display\": \"48.4亿\"\n  },\n  {\n    \"code\": \"09988\",\n    \"name\": \"阿里巴巴-W\",\n    \"price\": 81.5,\n    \"change_pct\": -3.49,\n    \"turnover\": 4538054912.0,\n    \"turnover_display\": \"45.4亿\"\n  },\n  {\n    \"code\": \"02828\",\n    \"name\": \"恒生中国企业\",\n    \"price\": 78.0,\n    \"change_pct\": -0.36,\n    \"turnover\": 4326341120.0,\n    \"turnover_display\": \"43.3亿\"\n  },\n  {\n    \"code\": \"01347\",\n    \"name\": \"华虹宏力\",\n    \"price\": 66.65,\n    \"change_pct\": -8.07,\n    \"turnover\": 2541441824.0,\n    \"turnover_display\": \"25.4亿\"\n  },\n  {\n    \"code\": \"06869\",\n    \"name\": \"长飞光纤光缆\",\n    \"price\": 78.0,\n    \"change_pct\": -12.75,\n    \"turnover\": 2242546240.0,\n    \"turnover_display\": \"22.4亿\"\n  },\n  {\n    \"code\": \"02269\",\n    \"name\": \"药明生物\",\n    \"price\": 50.55,\n    \"change_pct\": 1.42,\n    \"turnover\": 2180081392.0,\n    \"turnover_display\": \"21.8亿\"\n  },\n  {\n    \"code\": \"01299\",\n    \"name\": \"友邦保险\",\n    \"price\": 71.65,\n    \"change_pct\": 2.28,\n    \"turnover\": 2146225664.0,\n    \"turnover_display\": \"21.5亿\"\n  },\n  {\n    \"code\": \"03308\",\n    \"name\": \"中际旭创\",\n    \"price\": 464.0,\n    \"change_pct\": -12.95,\n    \"turnover\": 2057847632.0,\n    \"turnover_display\": \"20.6亿\"\n  },\n  {\n    \"code\": \"00939\",\n    \"name\": \"建设银行\",\n    \"price\": 10.24,\n    \"change_pct\": 1.69,\n    \"turnover\": 1897078496.0,\n    \"turnover_display\": \"19.0亿\"\n  },\n  {\n    \"code\": \"01024\",\n    \"name\": \"快手-W\",\n    \"price\": 22.74,\n    \"change_pct\": -5.09,\n    \"turnover\": 1885452992.0,\n    \"turnover_display\": \"18.9亿\"\n  },\n  {\n    \"code\": \"07709\",\n    \"name\": \"南方东英SK海力士每日杠杆最多2x\",\n    \"price\": 13.64,\n    \"change_pct\": -10.91,\n    \"turnover\": 1724073216.0,\n    \"turnover_display\": \"17.2亿\"\n  },\n  {\n    \"code\": \"01810\",\n    \"name\": \"小米集团-W\",\n    \"price\": 24.46,\n    \"change_pct\": -0.97,\n    \"turnover\": 1591712624.0,\n    \"turnover_display\": \"15.9亿\"\n  },\n  {\n    \"code\": \"01398\",\n    \"name\": \"工商银行\",\n    \"price\": 7.885,\n    \"change_pct\": 2.34,\n    \"turnover\": 1561073904.0,\n    \"turnover_display\": \"15.6亿\"\n  },\n  {\n    \"code\": \"00883\",\n    \"name\": \"中国海洋石油\",\n    \"price\": 21.6,\n    \"change_pct\": 0.65,\n    \"turnover\": 1479352960.0,\n    \"turnover_display\": \"14.8亿\"\n  },\n  {\n    \"code\": \"01548\",\n    \"name\": \"金斯瑞生物科技\",\n    \"price\": 38.1,\n    \"change_pct\": -2.31,\n    \"turnover\": 1442629120.0,\n    \"turnover_display\": \"14.4亿\"\n  }\n]\n\n## 输出要求\n1. 时段：收盘，正文400-500字，硬上限500字\n2. 只输出JSON，不输出其他任何文字：\n{\"article\":[{\"title\":\"港股收盘｜<15-25字>\",\"abstract\":\"<40字内>\",\"body\":\"<HTML正文>\"}]}\n3. 从数据里找今天最大的2-3件事，每件写一段，其余最后一段1-2句带过\n4. 消息面融入段落，不要单独的\"消息面\"\"要闻\"模块\n5. 写完就结束，不要\"展望\"\"研判\"\"关注\"结尾段\n6. 数字用约数：\"涨近2%\"\"成交逾22亿\"，不要太精确\n7. 用<p>包段落，<b>加粗小标题，不用表格、bullet、markdown\n\n收盘稿最后加TOP10：\n<p><b>成交额TOP10</b></p>\n<p style=\"font-size:14px;color:#555;line-height:2\">\n股票名(代码) 价格港元，涨跌X%，成交XX亿<br/>\n</p>\n\n## 禁用词\n情绪、承压、青睐、追捧、动能、格局、警惕、谨慎、虹吸、避风港、阴云、拖累、防御属性、风险偏好、承压消化、宜、需关注"
         },
-        "created_at": 1797931538
+        "created_at": 1797938476
       }
     }
   ],
